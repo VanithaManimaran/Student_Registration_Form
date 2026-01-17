@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1 class="title">Student Form</h1>
+    <div class="container1">
+      <form>
+        <table class="big_table">
+          <tr class="row_content">
+            <th class="table_heading"><label for="username">Name</label></th>
+            <td class="table_content">
+              <input id="username" type="text" placeholder="Type Name Here" />
+            </td>
+          </tr>
+          <tr class="row_content">
+            <th class="table_heading"><label for="age">Age</label></th>
+            <td class="table_content">
+              <input id="age" type="text" placeholder="Type Age Here" />
+            </td>
+          </tr>
+          <tr class="row_content">
+            <th class="table_heading"><label>Gender</label></th>
+            <td class="table_content">
+              <input type="radio" name="gender" value="male" checked/> Male
+              <input type="radio" name="gender" value="female" /> Female
+            </td>
+          </tr>
+          <tr class="row_content">
+            <th class="table_heading"><label>Course</label></th>
+            <td class="table_content">
+              <select id="course">
+                <option value="Select Course" selected disabled>
+                  Select Course
+                </option>
+                <option value="HTML">HTML</option>
+                <option value="Java Script">Java Script</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="C#">C#</option>
+              </select>
+            </td>
+          </tr>
+          <tr class="row_content">
+            <th class="table_heading"><label for="mail">Email</label></th>
+            <td class="table_content">
+              <input id="mail" type="text" placeholder="Type mail here" />
+            </td>
+          </tr>
+          <tr class="row_content">
+            <td class="table_content" colspan="2">
+              <button id="btn">Save</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </div>
+
+    <div class="container2">
+      <form>
+        <table class="small_table">
+          <tr class="sub_row">
+            <th class="sub_headings">Name</th>
+            <th class="sub_headings">AGE</th>
+            <th class="sub_headings">Course</th>
+            <th class="sub_headings">Gender</th>
+            <th class="sub_headings">Email</th>
+            <th class="sub_headings">Action</th>
+          </tr>
+          <tbody id="studentsBody"></tbody>
+        </table>
+      </form>
+    </div>
+    <script src="student.js"></script>
+  </body>
+</html>
